@@ -373,3 +373,43 @@ span {
     color: var(--text-muted);
     min-height: 1.2em;
 }
+
+
+/* Graphics Section */
+.graphics-section {
+    background-color: var(--bg-primary);
+    padding: var(--section-pad) 0;
+    border-bottom: 1px solid var(--border-subtle);
+}
+
+.graphics-section .vertical-frame {
+    aspect-ratio: 4 / 5;
+}
+
+.graphic-card {
+    margin: 0;
+}
+
+.graphic-card .vertical-frame {
+    background-color: var(--bg-surface);
+    border: 1px solid var(--border-subtle);
+    border-radius: var(--radius-card);
+    overflow: hidden;
+    transition: border-color 0.25s ease;
+}
+
+.graphic-card:hover .vertical-frame {
+    border-color: var(--accent);
+}
+
+.graphic-card .vertical-frame img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.35s ease;
+}
+
+.graphic-card:hover .vertical-frame img {
+    transform: scale(1.02);
+}
