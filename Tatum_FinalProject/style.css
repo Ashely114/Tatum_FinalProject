@@ -58,7 +58,7 @@ span {
 }
 
 .at-logo {
-    height: 32px;
+    height: 45px;
     width: auto;
     display: block;
     flex-shrink: 0;
@@ -70,7 +70,7 @@ span {
 
 .brand-mark {
     font-family: var(--font-display);
-    font-weight: 800;
+    font-weight: 750;
     font-size: 1.35rem;
     letter-spacing: -0.03em;
     color: var(--text-primary);
@@ -622,11 +622,6 @@ span {
 }
 
 /* Footer */
-.site-footer {
-    background-color: var(--bg-primary);
-    padding: 2rem 0;
-}
-
 .footer-inner {
     display: flex;
     align-items: center;
@@ -639,6 +634,28 @@ span {
     font-size: 0.78rem;
     letter-spacing: 0.06em;
     color: var(--text-muted);
+}
+
+.site-footer {
+    background-color: var(--accent);
+    padding: 2rem 0;
+    border-top: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.site-footer .copyright {
+    color: #FFFFFF;
+}
+
+.site-footer .back-to-top {
+    background-color: transparent;
+    color: #FFFFFF;
+    border-color: #FFFFFF;
+}
+
+.site-footer .back-to-top:hover {
+    background-color: #FFFFFF;
+    border-color: #FFFFFF;
+    color: var(--accent);
 }
 
 .back-to-top {
