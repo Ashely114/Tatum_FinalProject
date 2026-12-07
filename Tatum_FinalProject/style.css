@@ -12,7 +12,7 @@
     --font-mono: 'Space Mono', monospace;
     --container-max: 1200px;
     --gutter: 2rem;
-    --section-pad: 5rem;
+    --section-pad: 8rem;
     --grid-gap: 1.5rem;
     --radius-card: 2px;
     --radius-btn: 0px;
@@ -526,6 +526,91 @@ span {
     border-color: var(--accent);
     color: var(--accent);
     transform: translateY(-2px);
+}
+
+.contact-form {
+    width: 100%;
+    max-width: 680px;
+    margin: 3rem auto 0;
+    display: flex;
+    flex-direction: column;
+    gap: 1.35rem;
+}
+
+.contact-right-col {
+    padding-left: 3.5rem;
+    display: flex;
+    flex-direction: column;
+    gap: 2.25rem;
+}
+
+.contact-form {
+    display: flex;
+    flex-direction: column;
+    gap: 1.35rem;
+}
+
+.form-row {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1.25rem;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.form-group label {
+    font-family: var(--font-mono);
+    font-size: 0.78rem;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--text-muted);
+}
+
+.contact-form input[type="text"],
+.contact-form input[type="email"],
+.contact-form select,
+.contact-form textarea {
+    width: 100%;
+    padding: 0.85rem 1rem;
+    font-family: var(--font-body);
+    font-size: 1rem;
+    line-height: 1.5;
+    color: var(--text-primary);
+    background-color: var(--bg-surface);
+    border: 1px solid var(--border-subtle);
+    border-radius: var(--radius-card);
+    transition: border-color 0.2s ease, background-color 0.2s ease;
+}
+
+.contact-form select {
+    appearance: none;
+    cursor: pointer;
+}
+
+.contact-form textarea {
+    resize: vertical;
+    min-height: 120px;
+}
+
+.contact-form input:focus,
+.contact-form select:focus,
+.contact-form textarea:focus {
+    outline: none;
+    background-color: var(--bg-primary);
+    border-color: var(--accent);
+}
+
+.contact-form ::placeholder {
+    color: var(--text-muted);
+    opacity: 0.75;
+}
+
+.form-submit {
+    align-self: flex-start;
 }
 
 /* Footer */
