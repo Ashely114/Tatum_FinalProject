@@ -1,0 +1,25 @@
+:root {
+  /* Main Palette */
+  --bg-primary: #F7F6F2;
+  --bg-surface: #EAE7DF;
+  --border-subtle: #CFCBC0;
+  --text-muted: #5C5A54;
+  --text-primary: #1A1918;
+
+  /* Single Accent Color */
+  --accent: #1D4ED8;
+  --accent-hover: #1E40AF;
+
+  /* Google Fonts */
+  --font-display: 'Syne', sans-serif;
+  --font-body: 'Newsreader', Georgia, serif;
+  --font-mono: 'Space Mono', monospace;
+
+  /* Layout & Spacing */
+  --container-max: 1200px;
+  --gutter: 2rem;
+  --section-pad: 5rem;
+  --grid-gap: 1.5rem;
+  --radius-card: 2px;
+  --radius-btn: 0px;
+}
