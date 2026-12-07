@@ -475,3 +475,55 @@ span {
     color: var(--text-primary);
     max-width: 54ch;
 }
+
+/* Contact Section */
+.contact-section {
+    background-color: var(--bg-primary);
+    padding: var(--section-pad) 0;
+    border-bottom: 1px solid var(--border-subtle);
+}
+
+.contact-split {
+    display: grid;
+    grid-template-columns: 0.85fr 1.15fr;
+    align-items: center;
+}
+
+.contact-heading-col {
+    padding-right: 3.5rem;
+    border-right: 1px solid var(--border-subtle);
+}
+
+.contact-links-grid {
+    padding-left: 3.5rem;
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: var(--grid-gap);
+}
+
+.contact-tile {
+    aspect-ratio: 1 / 1;
+    background-color: var(--bg-surface);
+    border: 1px solid var(--border-subtle);
+    border-radius: 16px;
+    padding: 0.75rem;
+    color: var(--text-primary);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    overflow: hidden;
+    transition: border-color 0.2s ease, color 0.2s ease, background-color 0.2s ease, transform 0.2s ease;
+}
+
+.contact-tile svg {
+    width: 100%;
+    height: 100%;
+    display: block;
+}
+
+.contact-tile:hover {
+    border-color: var(--accent);
+    color: var(--accent);
+    transform: translateY(-2px);
+}
