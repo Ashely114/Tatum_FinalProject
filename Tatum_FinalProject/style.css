@@ -413,3 +413,65 @@ span {
 .graphic-card:hover .vertical-frame img {
     transform: scale(1.02);
 }
+
+/* About Section */
+.about-section {
+    background-color: var(--bg-primary);
+    padding: var(--section-pad) 0;
+    border-bottom: 1px solid var(--border-subtle);
+}
+
+.about-split {
+    display: grid;
+    grid-template-columns: 0.9fr 1.1fr;
+    align-items: stretch;
+}
+
+.about-left-col {
+    padding-right: 3.5rem;
+    border-right: 1px solid var(--border-subtle);
+    display: flex;
+    flex-direction: column;
+    gap: 1.75rem;
+}
+
+.portrait-frame {
+    margin: 0;
+    width: 100%;
+    max-width: 320px;
+    aspect-ratio: 3 / 4;
+    background-color: var(--bg-surface);
+    border: 1px solid var(--border-subtle);
+    border-radius: var(--radius-card);
+    overflow: hidden;
+    transition: border-color 0.25s ease;
+}
+
+.portrait-frame:hover {
+    border-color: var(--accent);
+}
+
+.portrait-frame img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center top;
+    display: block;
+}
+
+
+.about-right-col {
+    padding-left: 3.5rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 1.35rem;
+}
+
+.about-right-col p {
+    font-family: var(--font-body);
+    font-size: 1.15rem;
+    line-height: 1.7;
+    color: var(--text-primary);
+    max-width: 54ch;
+}
