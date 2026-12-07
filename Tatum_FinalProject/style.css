@@ -1,25 +1,84 @@
+
+/* Global Styles */
 :root {
-  /* Main Palette */
   --bg-primary: #F7F6F2;
   --bg-surface: #EAE7DF;
   --border-subtle: #CFCBC0;
   --text-muted: #5C5A54;
   --text-primary: #1A1918;
-
-  /* Single Accent Color */
   --accent: #1D4ED8;
   --accent-hover: #1E40AF;
-
-  /* Google Fonts */
   --font-display: 'Syne', sans-serif;
   --font-body: 'Newsreader', Georgia, serif;
   --font-mono: 'Space Mono', monospace;
-
-  /* Layout & Spacing */
   --container-max: 1200px;
   --gutter: 2rem;
   --section-pad: 5rem;
   --grid-gap: 1.5rem;
   --radius-card: 2px;
   --radius-btn: 0px;
+}
+
+
+/* Site Header */
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background-color: rgba(247, 246, 242, 0.92);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.header-inner {
+  max-width: var(--container-max);
+  margin: 0 auto;
+  padding: 0 var(--gutter);
+  height: 4.5rem;
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.at-logo {
+  height: 32px;
+  width: auto;
+  display: block;
+  flex-shrink: 0;
+}
+
+.brand-mark {
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: 1.35rem;
+  letter-spacing: -0.03em;
+  color: var(--text-primary);
+  text-decoration: none;
+  margin-right: auto;
+  transition: color 0.2s ease;
+}
+
+.brand-mark:hover {
+  color: var(--accent);
+}
+
+.main-nav {
+  display: flex;
+  align-items: center;
+  gap: 2.25rem;
+}
+
+.main-nav a {
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--text-muted);
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.main-nav a:hover {
+  color: var(--accent);
 }
