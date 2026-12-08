@@ -70,7 +70,7 @@ span {
 
 .brand-mark {
     font-family: var(--font-display);
-    font-weight: 750;
+    font-weight: 800;
     font-size: 1.35rem;
     letter-spacing: -0.03em;
     color: var(--text-primary);
@@ -536,15 +536,6 @@ span {
     transform: translateY(-2px);
 }
 
-.contact-form {
-    width: 100%;
-    max-width: 680px;
-    margin: 3rem auto 0;
-    display: flex;
-    flex-direction: column;
-    gap: 1.35rem;
-}
-
 .contact-right-col {
     padding-left: 3.5rem;
     display: flex;
@@ -553,6 +544,10 @@ span {
 }
 
 .contact-form {
+    width: 100%;
+    max-width: var(--container-max);
+    margin: 3.5rem auto 0;
+    padding: 0 var(--gutter);
     display: flex;
     flex-direction: column;
     gap: 1.35rem;
