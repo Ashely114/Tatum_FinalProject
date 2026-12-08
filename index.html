@@ -30,7 +30,7 @@
     <link rel="stylesheet" href="style.css">
 </head>
 
-<body>
+<body id="top">
     <main>
         <header class="site-header">
             <div class="container header-inner">
@@ -48,9 +48,9 @@
 
         <section class="hero-section">
             <div class="container">
-                <p class="eyebrow">Based in Fort Worth, TX</p>
+                <p class="eyebrow" data-reveal="fade">Based in Fort Worth, TX</p>
 
-                <div class="hero-split">
+                <div class="hero-split" data-reveal="fade">
                     <div class="hero-headline-col">
                         <h1 class="hero-title">
                             Multimedia<br>
@@ -75,32 +75,32 @@
         <section id="photos" class="portfolio-section photos-section">
             <div class="container">
                 <div class="photo-grid">
-                    <div class="section-heading-block">
+                    <div class="section-heading-block" data-reveal>
                         <h2 class="section-title">Selected<br><span>Photography</span></h2>
                     </div>
 
-                    <figure class="photo-item photo-top-right">
+                    <figure class="photo-item photo-top-right" data-reveal>
                         <img src="images/image-1.webp" alt="">
                     </figure>
 
-                    <figure class="photo-item photo-col1-tall">
+                    <figure class="photo-item photo-col1-tall" data-reveal>
                         <img src="images/image-2.webp" alt="">
                     </figure>
-                    <figure class="photo-item photo-col1-bottom">
+                    <figure class="photo-item photo-col1-bottom" data-reveal>
                         <img src="images/image-3.webp" alt="">
                     </figure>
 
-                    <figure class="photo-item photo-col2-top">
+                    <figure class="photo-item photo-col2-top" data-reveal>
                         <img src="images/image-4.webp" alt="">
                     </figure>
-                    <figure class="photo-item photo-col2-tall">
+                    <figure class="photo-item photo-col2-tall" data-reveal>
                         <img src="images/image-5.webp" alt="">
                     </figure>
 
-                    <figure class="photo-item photo-col3-tall">
+                    <figure class="photo-item photo-col3-tall" data-reveal>
                         <img src="images/image-6.webp" alt="">
                     </figure>
-                    <figure class="photo-item photo-col3-bottom">
+                    <figure class="photo-item photo-col3-bottom" data-reveal>
                         <img src="images/image-7.webp" alt="">
                     </figure>
                 </div>
@@ -109,13 +109,13 @@
 
         <section id="videos" class="portfolio-section videos-section">
             <div class="container">
-                <div class="split-section-header">
+                <div class="split-section-header" data-reveal>
                     <h2 class="section-title">Selected<br><span>Videos</span></h2>
                     <p class="section-subtitle"><i>With an emphasis on short form content.</i></p>
                 </div>
 
                 <div class="media-three-grid">
-                    <figure class="media-card video-card">
+                    <figure class="media-card video-card" data-reveal>
                         <div class="vertical-frame">
                             <video src="videos/video-1.mp4" controls poster="images/video-thumb-1.webp"></video>
                         </div>
@@ -123,7 +123,7 @@
                             Tarrant County.</figcaption>
                     </figure>
 
-                    <figure class="media-card video-card">
+                    <figure class="media-card video-card" data-reveal>
                         <div class="vertical-frame">
                             <video src="videos/video-2.mp4" controls poster="images/video-thumb-2.webp"></video>
                         </div>
@@ -131,7 +131,7 @@
                             Tarrant County.</figcaption>
                     </figure>
 
-                    <figure class="media-card video-card">
+                    <figure class="media-card video-card" data-reveal>
                         <div class="vertical-frame">
                             <video src="videos/video-3.mp4" controls poster="images/video-thumb-3.webp"></video>
                         </div>
@@ -144,27 +144,27 @@
 
         <section id="graphics" class="portfolio-section graphics-section">
             <div class="container">
-                <div class="split-section-header">
+                <div class="split-section-header" data-reveal>
                     <h2 class="section-title">Selected<br><span>Graphics</span></h2>
                     <p class="section-subtitle"><i>With an emphasis on social media cards.</i></p>
                 </div>
 
                 <div class="media-three-grid">
-                    <figure class="media-card graphic-card">
+                    <figure class="media-card graphic-card" data-reveal>
                         <div class="vertical-frame">
                             <img src="images/graphic-1.webp" alt="">
                         </div>
                         <figcaption></figcaption>
                     </figure>
 
-                    <figure class="media-card graphic-card">
+                    <figure class="media-card graphic-card" data-reveal>
                         <div class="vertical-frame">
                             <img src="images/graphic-2.webp" alt="">
                         </div>
                         <figcaption></figcaption>
                     </figure>
 
-                    <figure class="media-card graphic-card">
+                    <figure class="media-card graphic-card" data-reveal>
                         <div class="vertical-frame">
                             <img src="images/graphic-3.webp" alt="">
                         </div>
@@ -175,7 +175,7 @@
         </section>
 
         <section id="about" class="about-section">
-            <div class="container about-split">
+            <div class="container about-split" data-reveal>
                 <div class="about-left-col">
                     <h2 class="section-title">About<br><span>Ashelynne</span></h2>
                     <figure class="portrait-frame">
@@ -209,7 +209,7 @@
         </section>
 
         <section id="contact" class="contact-section">
-            <div class="container contact-split">
+            <div class="container contact-split" data-reveal>
                 <div class="contact-heading-col">
                     <h2 class="section-title">Contact<br><span>Me</span></h2>
                 </div>
@@ -252,7 +252,7 @@
                     </a>
                 </div>
             </div>
-            <form class="contact-form" action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+            <form class="contact-form" action="https://formspree.io/f/YOUR_FORM_ID" method="POST" data-reveal>
                 <div class="form-row">
                     <div class="form-group">
                         <label for="contact-name">Name</label>
@@ -295,6 +295,44 @@
         </footer>
 
     </main>
+
+    <script>
+        (function () {
+            const items = document.querySelectorAll('[data-reveal]');
+            if (!items.length) return;
+
+            const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+            if (prefersReducedMotion || !('IntersectionObserver' in window)) {
+                items.forEach((el) => el.classList.add('is-visible'));
+                return;
+            }
+
+            const observer = new IntersectionObserver(
+                (entries) => {
+                    entries.forEach((entry) => {
+                        if (!entry.isIntersecting) return;
+
+                        const el = entry.target;
+                        const parent = el.parentElement;
+                        if (parent && (parent.classList.contains('photo-grid') || parent.classList.contains('media-three-grid'))) {
+                            const siblings = Array.from(parent.querySelectorAll('[data-reveal]'));
+                            const index = siblings.indexOf(el);
+                            el.style.transitionDelay = `${Math.min(index * 75, 300)}ms`;
+                        }
+
+                        el.classList.add('is-visible');
+                        observer.unobserve(el);
+                    });
+                },
+                {
+                    threshold: 0.12,
+                    rootMargin: '0px 0px -40px 0px'
+                }
+            );
+
+            items.forEach((el) => observer.observe(el));
+        })();
+    </script>
 </body>
 
 </html>
