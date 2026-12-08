@@ -827,3 +827,190 @@ span {
         grid-template-columns: 1fr;
     }
 }
+
+@media (max-width: 480px) {
+    :root {
+        --section-pad: 4rem;
+        --gutter: 1rem;
+    }
+
+    html,
+    body {
+        overflow-x: clip;
+        max-width: 100%;
+    }
+
+    /* Header */
+    .header-inner {
+        height: auto;
+        min-height: 3.75rem;
+        padding-top: 0.5rem;
+        padding-bottom: 0.5rem;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        gap: 0.5rem;
+    }
+
+    .at-logo {
+        height: 28px;
+    }
+
+    .brand-mark {
+        font-size: 0.95rem;
+        margin-right: auto;
+    }
+
+    .main-nav {
+        width: 100%;
+        justify-content: space-between;
+        gap: 0.5rem;
+        padding-top: 0.25rem;
+    }
+
+    .main-nav a {
+        font-size: 0.68rem;
+        letter-spacing: 0.04em;
+    }
+
+    /* Hero: stack headline (h1) above tagline & buttons */
+    .hero-section .eyebrow {
+        margin-bottom: 1.5rem;
+        padding-bottom: 0.85rem;
+    }
+
+    .hero-split {
+        display: flex;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 1.5rem;
+    }
+
+    .hero-headline-col,
+    .hero-intro-col {
+        width: 100%;
+        min-width: 0;
+        padding-left: 0;
+        padding-right: 0;
+        border-right: none;
+    }
+
+    .hero-tagline {
+        font-size: 1.05rem;
+        max-width: none;
+        width: 100%;
+    }
+
+    .hero-buttons {
+        width: 100%;
+        gap: 0.75rem;
+    }
+
+    .btn {
+        padding: 0.7rem 1.1rem;
+        font-size: 0.7rem;
+    }
+
+    /* Photos & Media Grids */
+    .photo-grid,
+    .media-three-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 0.5rem;
+    }
+
+    .photo-item,
+    .media-card,
+    .vertical-frame {
+        min-width: 0;
+    }
+
+    .media-card {
+        gap: 0.4rem;
+    }
+
+    .media-card figcaption {
+        font-size: 0.58rem;
+        letter-spacing: 0.01em;
+    }
+
+    /* About: place portrait and bio containers beneath h2 */
+    .about-split {
+        display: flex;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 1.5rem;
+    }
+
+    .about-left-col {
+        width: 100%;
+        min-width: 0;
+        padding-right: 0;
+        border-right: none;
+        align-items: flex-start;
+        gap: 1.25rem;
+    }
+
+    .portrait-frame {
+        max-width: 200px;
+    }
+
+    .about-right-col {
+        width: 100%;
+        min-width: 0;
+        padding-left: 0;
+        gap: 1.1rem;
+    }
+
+    .about-right-col p {
+        font-size: 1rem;
+        line-height: 1.6;
+        max-width: none;
+        width: 100%;
+    }
+
+    /* Contact */
+    .contact-split {
+        gap: 1.5rem;
+    }
+
+    .contact-heading-col,
+    .contact-links-grid,
+    .contact-form {
+        min-width: 0;
+    }
+
+    .contact-links-grid {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+        gap: 0.65rem;
+    }
+
+    .contact-tile {
+        border-radius: 10px;
+        padding: 0.4rem;
+    }
+
+    .contact-form {
+        margin-top: 2rem;
+        gap: 1rem;
+    }
+
+    .form-submit {
+        width: 100%;
+        text-align: center;
+    }
+
+    /* Footer */
+    .site-footer {
+        padding: 1.5rem 0;
+    }
+
+    .footer-inner {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 0.75rem;
+    }
+
+    .back-to-top {
+        padding: 0.65rem 1.1rem;
+        font-size: 0.7rem;
+    }
+}
